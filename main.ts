@@ -1,0 +1,23 @@
+basic.forever(function () {
+    led.toggle(4, 0)
+    basic.pause(500)
+    basic.clearScreen()
+    led.toggle(4, 1)
+    basic.pause(500)
+    basic.clearScreen()
+    led.toggle(4, 2)
+    basic.pause(500)
+    basic.clearScreen()
+    led.toggle(4, 3)
+    basic.pause(500)
+    basic.clearScreen()
+    led.plot(4, 4)
+    basic.pause(500)
+    basic.clearScreen()
+    led.plot(4, 4)
+    basic.pause(500)
+    led.plot(4, 3)
+})
+basic.forever(function () {
+	
+})
